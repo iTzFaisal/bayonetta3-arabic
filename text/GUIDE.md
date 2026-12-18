@@ -28,6 +28,10 @@ Sigurd = سيغورد (male, DOCT/FIXR..): the gentle "professor"/"doctor" scien
  Midmyers Sigurd ميدمايرز سيغورد). Bayonetta calls him "professor" = يا بروفيسور.
 Singularity = سينغيولاريتي (male, BOS1..): grand, cold, sinister villain; "Alpha" = ألفا.
 Rosa = روزا (female). Baal / Baal Zebul = بعل / بعل زبول (female demon queen, BAEL). Phantasmaraneae = فانتازمارانيا.
+Infernal Demons that speak (PHAN Phantasmaraneae, SPHA...) are MASCULINE; they call Bayonetta "mistress" = سيدتي.
+Bayonetta calls Viola "kitty" = يا قطتي (about her: القطة); Luka calls Viola "Violita" = فيوليتا.
+Enochian incantations (summoning chants, Latin capitals) are written in Arabic letters, transliterated.
+French words in Bayonetta β4 / Rosa's lines: Maîtresse سيدتي, maman ماما, Mon fille يا ابنتي, Merde سحقًا.
 Narrator (NARR) = whoever speaks the cutscene (often Viola as a child, read context).
 Soldiers (SDF*, FSL*, FSOL, CAPT) = male, short military radio talk ("Over." = حول, "Roger" = علم، "HQ" = القيادة).
 Mind grammatical gender: Bayonetta, Viola, Jeanne, Rosa, Cereza, Baal and the Alters are addressed in the FEMININE.
