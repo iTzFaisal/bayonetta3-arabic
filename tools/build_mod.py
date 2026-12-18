@@ -82,24 +82,47 @@ def vwidth(logical):
                                 .translate(ftb_build.PUNCT_MAP), PTD_TOKEN)
 
 
-def wrap(ar, box, report=None):
-    """Break logical Arabic lines wider than the box at spaces (the engine's own wrap breaks RTL order)."""
+# Only prose descriptions are wrapped by us (the engine's own auto-wrap breaks RTL order). Names, list labels,
+# HUD action-guide rows, skill command lines etc. must stay on one line (the game gives them a wider area).
+WRAP_GROUPS = re.compile(r'^(core_pln:(COP_TUTO_DETAIL|COP_SHOP_IT|COP_DETAIL_\w+|CORE_\w+_DETAIL|COP_WITCHHEART_GUIDE|'
+                         r'COP_MOONPEARL_GUIDE|COP_OPTION_WARNING|COP_SUB_DTUTORIAL_GUIDE)|core_pln_link:COP_DETAIL_\w+)$')
+UNIT = re.compile(r'\[[A-Z_]+:[^\]]*\]|\S+')   # tokens (may contain a space before ']') are atomic
+
+
+def wrap_line(line, box, report=None):
+    if not ARABIC_CHARS.search(line) or vwidth(line) <= box:
+        return [line]
+    out, cur = [], ''
+    for u in UNIT.findall(line):
+        cand = u if not cur else cur + ' ' + u
+        if cur and vwidth(cand) > box:
+            out.append(cur)
+            cur = u
+        else:
+            cur = cand
+    out.append(cur)
+    if report is not None:
+        report['wrapped'] = report.get('wrapped', 0) + 1
+    return out
+
+
+def wrap(ar, group, report=None):
+    """Break logical Arabic lines wider than the group's box at spaces."""
+    box = BOX.get(group, BOX_DEFAULT)
+    if group.startswith('core_pln:SK_DETAIL'):
+        # header block (command line + "(Demon ... Skill)" tag) stays as written, only the description wraps
+        if '\n\n' not in ar:
+            return ar
+        head, body = ar.split('\n\n', 1)
+        out = []
+        for line in body.split('\n'):
+            out += wrap_line(line, box, report)
+        return head + '\n\n' + '\n'.join(out)
+    if not WRAP_GROUPS.match(group):
+        return ar
     out = []
     for line in ar.split('\n'):
-        if not ARABIC_CHARS.search(line) or vwidth(line) <= box:
-            out.append(line)
-            continue
-        words = line.split(' ')
-        cur = words[0]
-        for w in words[1:]:
-            if vwidth(cur + ' ' + w) <= box:
-                cur += ' ' + w
-            else:
-                out.append(cur)
-                cur = w
-        out.append(cur)
-        if report is not None:
-            report['wrapped'] = report.get('wrapped', 0) + 1
+        out += wrap_line(line, box, report)
     return '\n'.join(out)
 
 
@@ -129,8 +152,8 @@ def build_ptd(en, ar, files, report):
     for o in occ:
         if o[0] == 'ptd' and o[-1] in ar:
             stem = os.path.basename(o[1])[:-len('_USen.bin')]
-            box = BOX.get(box_group(stem, o[2]), BOX_DEFAULT)
-            by_file.setdefault(o[1], {})[o[2]] = ptd_visual(wrap(ar[o[-1]], box, report))
+            grp = box_group(stem, o[2])
+            by_file.setdefault(o[1], {})[o[2]] = ptd_visual(wrap(ar[o[-1]], grp, report))
     chars = set()
     for p, tr in sorted(by_file.items()):
         t = ptd.Ptd(open(p, 'rb').read())
