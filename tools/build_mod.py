@@ -187,10 +187,32 @@ def build_fonts(files, chars):
         print('  MISSING in font_01:', ''.join(missing), [hex(ord(c)) for c in missing][:20])
 
 
+def release():
+    """zip for the GitHub release: iTzFaisal-Arabic/ (romfs/ui_001.pkz only) + README + licenses + .sha256"""
+    import glob
+    import hashlib
+    import zipfile
+    dst = 'dist/iTzFaisal-Arabic.zip'
+    items = []
+    for p in sorted(glob.glob('dist/iTzFaisal-Arabic/**/*', recursive=True)):
+        if os.path.isfile(p):
+            items.append((p, p.split('dist/', 1)[1].replace(os.sep, '/')))
+    for p in ['README.md', 'LICENSE'] + sorted(glob.glob('fonts/*OFL*')):
+        if os.path.isfile(p):
+            items.append((p, 'licenses/' + os.path.basename(p)))
+    with zipfile.ZipFile(dst, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for p, arc in items:
+            z.write(p, arc)
+    h = hashlib.sha256(open(dst, 'rb').read()).hexdigest()
+    open(dst + '.sha256', 'w').write(f'{h}  {os.path.basename(dst)}\n')
+    print(f'release: {dst} ({len(items)} files, {os.path.getsize(dst) >> 20} MiB, sha256 {h[:16]}...)')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--extra', action='append', default=[])
     ap.add_argument('--out', default='dist/iTzFaisal-Arabic')
+    ap.add_argument('--release', action='store_true', help='also zip dist/iTzFaisal-Arabic.zip (+ README, licenses)')
     a = ap.parse_args()
     t0 = time.time()
     en, ar = load_translations(a.extra)
@@ -206,6 +228,8 @@ def main():
     shutil.rmtree(out, ignore_errors=True)
     pkz.write_new(files, out / 'romfs' / f'{PKZ_NAME}.pkz')
     print(f'{len(files)} files -> {out}/romfs/{PKZ_NAME}.pkz  {report}  ({time.time() - t0:.1f} s)')
+    if a.release:
+        release()
 
 
 if __name__ == '__main__':
