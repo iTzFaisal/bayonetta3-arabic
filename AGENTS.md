@@ -86,4 +86,6 @@ uv run tools/misc_build.py preview work/shots/misc_prev [KEYREGEX]   # before/af
   where the miscTex name cards show (Anatomia Complex = enemies, Characters = Rodin/Bayonetta...). The test save is
   at the game start; only a few archive entries are unlocked.
 - The image reader often reports a fresh screenshot as missing: read it again.
-- `work/eden_test` holds copied keys: delete it when finished.
+- `work/eden_test` holds copied keys: delete it when finished (done after the v1.0 release; recreate with mkeden.py to
+  test again). Release: `uv run tools/build_mod.py --release` -> dist/iTzFaisal-Arabic.zip (+ README, licenses,
+  .sha256); published at https://github.com/iTzFaisal/bayonetta3-arabic/releases/tag/v1.0 (tag v1.0, repo public).
