@@ -1,0 +1,147 @@
+"""Build the Arabic mod: dist/iTzFaisal-Arabic/romfs/<PKZ_NAME>.pkz holding only the files we change.
+
+  uv run tools/build_mod.py [--extra work/p4_ar.json] [--out dist/iTzFaisal-Arabic]
+
+Translations: text/en.json ids -> text/ar_*.json (+ text/fixups.json, + --extra files for tests), Arabic in logical
+order. MCD (menus) are shaped and sliced into each file's own atlas by mcd_build; PTD text is shaped to visual-order
+presentation forms and drawn with the global FTB fonts (fonts built by ftb_build).
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import shutil
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ftb_build  # noqa: E402
+import mcd_build  # noqa: E402
+import pkz  # noqa: E402
+import ptd  # noqa: E402
+from arabic_visual import convert  # noqa: E402
+from dat import Dat  # noqa: E402
+
+PKZ_NAME = 'ui_001'   # any extra archive overrides the game's entries of the same name (tested in Eden)
+
+
+def load_translations(extra=()):
+    en = json.load(open('text/en.json', encoding='utf-8'))
+    ar = {}
+    for f in sorted(glob.glob('text/ar_*.json')):
+        ar.update(json.load(open(f, encoding='utf-8')))
+    if os.path.exists('text/fixups.json'):
+        fx = json.load(open('text/fixups.json', encoding='utf-8'))
+        ar.update(fx.get('id', {}))
+    for f in extra:
+        ar.update(json.load(open(f, encoding='utf-8')))
+    return en, {k: v for k, v in ar.items() if k in en and v}
+
+
+def build_mcd(en, ar, files, report):
+    occ = json.load(open('work/occ.json', encoding='utf-8'))
+    by_dat = {}
+    for o in occ:
+        if o[0] == 'mcd' and o[-1] in ar:
+            by_dat.setdefault(o[1], {})[en[o[-1]]] = ar[o[-1]]
+    for p, tr in sorted(by_dat.items()):
+        dtt = p[:-4] + '.dtt'
+        r = mcd_build.build(open(p, 'rb').read(), open(dtt, 'rb').read(), tr, report)
+        if r:
+            name = 'ui/' + os.path.basename(p)
+            files[name] = r[0]
+            files[name[:-4] + '.dtt'] = r[1]
+            print(f'  mcd {name}: {len(tr)} texts')
+
+
+PTD_TOKEN = re.compile(r'\[(?P<k>[A-Z_]+):(?P<v>[^\]]*)\]')   # [BTN:A ] [ICON:PUNCH ] [KC:B_AVOID ]: icons
+FONTS = (1, 2, 3)    # global fonts English text uses (4/5 Chinese, 6-8 Korean, 9/10 Traditional Chinese)
+
+
+ARABIC_CHARS = re.compile('[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufeff]')
+TAG_SPLIT = re.compile(r'(\[[A-Z_]+:[^\]]*\])')
+
+
+def ptd_visual(ar):
+    """logical Arabic -> visual presentation forms, CRLF lines. Latin punctuation inside Arabic lines becomes private-use
+    look-alikes (ftb_build.PUNCT): the engine applies Japanese line rules (kinsoku), and a line that starts with '.'
+    (the logical end of an RTL line) gets merged into the previous one."""
+    v = convert(ar, token_re=PTD_TOKEN, state_keys=(), number_keys=(), word_keys=())
+    out = []
+    for line in v.split('\n'):
+        if ARABIC_CHARS.search(line):
+            line = ''.join(p if TAG_SPLIT.fullmatch(p) else p.translate(ftb_build.PUNCT_MAP)
+                           for p in TAG_SPLIT.split(line))
+        out.append(line)
+    # The engine left-aligns lines: pad shorter Arabic lines on the (visual) left so all end at the same right edge.
+    # Widths are measured in font 2 (subtitles / descriptions); font 1 Arabic has nearly the same advances.
+    if len(out) > 1 and ARABIC_CHARS.search(v):
+        ws = [ftb_build.line_width(2, L, PTD_TOKEN) for L in out]
+        full = max(ws)
+        out = [ftb_build.spacers(full - w) + L if L and ARABIC_CHARS.search(L) else L for L, w in zip(out, ws)]
+    return '\r\n'.join(out)
+
+
+def build_ptd(en, ar, files, report):
+    occ = json.load(open('work/occ.json', encoding='utf-8'))
+    by_file = {}
+    for o in occ:
+        if o[0] == 'ptd' and o[-1] in ar:
+            by_file.setdefault(o[1], {})[o[2]] = ptd_visual(ar[o[-1]])
+    chars = set()
+    for p, tr in sorted(by_file.items()):
+        t = ptd.Ptd(open(p, 'rb').read())
+        h, rows = t.columns[0]
+        ids = {v: k for k, v in t.name_of.items()}
+        new = [(lh, tr.get(t.name_of[lh], s)) for lh, s in rows]
+        t.columns[0] = (h, new)
+        for v in tr.values():
+            chars |= set(PTD_TOKEN.sub('', v))
+        name = p.split('work/x/', 1)[1]
+        files[name] = t.build()
+        print(f'  ptd {name}: {len(tr)} texts')
+    report['ptd_chars'] = len(chars)
+    return chars
+
+
+def build_fonts(files, chars):
+    for n in FONTS:
+        stem = f'font_{n:02d}'
+        d, t, recs = ftb_build.build(open(f'work/x/font/{stem}.dat', 'rb').read(),
+                                     open(f'work/x/font/{stem}.dtt', 'rb').read(), n)
+        files[f'font/{stem}.dat'] = d
+        files[f'font/{stem}.dtt'] = t
+        print(f'  font {stem}: +{len(recs)} glyphs')
+    have = set()
+    import ftb
+    f = ftb.Ftb(Dat(files['font/font_01.dat']).get('font_01.ftb'))
+    have = {chr(g[0]) for g in f.glyphs}
+    missing = sorted(c for c in chars if c not in have and c not in '\r\n')
+    if missing:
+        print('  MISSING in font_01:', ''.join(missing), [hex(ord(c)) for c in missing][:20])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--extra', action='append', default=[])
+    ap.add_argument('--out', default='dist/iTzFaisal-Arabic')
+    a = ap.parse_args()
+    t0 = time.time()
+    en, ar = load_translations(a.extra)
+    print(f'{len(ar)}/{len(en)} strings translated')
+    files = {}
+    report = {}
+    build_mcd(en, ar, files, report)
+    chars = build_ptd(en, ar, files, report)
+    build_fonts(files, chars)
+    out = Path(a.out)
+    shutil.rmtree(out, ignore_errors=True)
+    pkz.write_new(files, out / 'romfs' / f'{PKZ_NAME}.pkz')
+    print(f'{len(files)} files -> {out}/romfs/{PKZ_NAME}.pkz  {report}  ({time.time() - t0:.1f} s)')
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    main()

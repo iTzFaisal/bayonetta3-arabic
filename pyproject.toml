@@ -1,0 +1,21 @@
+[project]
+name = "bayonetta3-arabic"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "capstone>=5.0.9",
+    "cryptography>=51.0.1",
+    "etcpak>=0.9.15",
+    "fonttools>=4.69.1",
+    "freetype-py>=2.5.1",
+    "lz4>=4.4.5",
+    "numba>=0.68.1",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pycryptodome>=4.8.0",
+    "pyooz>=0.0.8",
+    "scipy>=1.18.1",
+    "texture2ddecoder>=1.0.6",
+    "uharfbuzz>=0.57.0",
+]
