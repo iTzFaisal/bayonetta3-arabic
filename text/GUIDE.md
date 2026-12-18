@@ -1,110 +1,102 @@
-# Bayonetta 2 -> Arabic: translation guide
+# Bayonetta 3 -> Arabic: translation guide
 
-Game: Bayonetta 2 (PlatinumGames, Nintendo Switch). Stylish dark-fantasy action. Bayonetta, an Umbra Witch, goes to
-Inferno to rescue Jeanne's soul, crosses Noatun and the holy mountain Fimbulventr with the boy Loki, fights angels
-(Paradiso) and demons (Inferno), meets the Masked Lumen (young Balder) and her mother Rosa in the past, and faces the
-Prophet / Loptr, who wants Aesir's power. Sequel to Bayonetta 1 (same names and terms, see glossary).
+Game: Bayonetta 3 (PlatinumGames, Nintendo Switch). Stylish dark-fantasy action across the Multiverse. Homunculi,
+man-made bioweapons led by Singularity, are destroying world after world. Viola, a punk Umbra Witch in training from
+another universe, asks Bayonetta for help: with Jeanne, Luka (now the wolf-man Lukaon) and Rodin, Bayonetta travels
+to other worlds with the scientist Sigurd to collect the Chaos Gears, meets her Alters (other-world Bayonettas),
+and uses Demon Slave (summoning Infernal Demons) and Demon Masquerade (fusing with them). Sequel to Bayonetta 1 and
+2: same names and terms where they recur (glossary).
 Register: fluent, natural Modern Standard Arabic as in high-quality game/film localization, not literal.
-Tone: elegant, witty, sharp sarcasm; innuendo stays witty; angels and myth narration are grand and archaic.
-Mild profanity -> natural Arabic insults (تبًّا، أيها الوغد، اللعنة، اللعين...), not obscene.
+Tone: elegant, witty, sharp sarcasm; innuendo stays witty; demons, angels, Singularity and myth narration are grand
+and archaic; soldiers' radio chatter is short and military.
+Mild profanity -> natural Arabic insults (تبًا، أيها الوغد، اللعنة، اللعين...), not obscene.
 Keep UI strings short: they must fit small menu boxes.
 
 ## Characters (voice and grammatical gender)
-Bayonetta = بايونيتا (female): teasing, confident, elegant sarcasm; calls Luka "Cheshire" = شيشاير.
-Jeanne = جان (female): proud, refined, fierce, Bayonetta's rival and best friend.
-Loki = لوكي (male, a boy): cheeky, impatient, cocky street kid with amnesia; calls Bayonetta "lady" (يا سيدة).
-Luka (Redgrave) = لوكا (ريدغريف) (male): dramatic journalist, flirty, comic.
-Rodin = رودان (male): cool, deep, streetwise bartender/arms dealer, runs "The Gates of Hell".
-Enzo = إنزو (male): whiny, fast-talking, crude comic.
-Masked Lumen / Balder = اللومن المقنع / بالدر (male): young Balder, intense, grim, terse.
-Rosa = روزا (female): Bayonetta's mother, an Umbra Witch, warm and strong.
-Cereza = سيريزا (Bayonetta's real name, female). "Mummy" = ماما.
-Loptr / the Prophet = لوبتر / النبي (male): grand, sinister, theatrical villain.
-Aesir = إيسر (male god). Angels/demons that speak = biblical, archaic, pompous.
-Mind grammatical gender: Bayonetta, Jeanne, Rosa and Cereza are addressed in the FEMININE.
+Bayonetta = بايونيتا (female, id suffix BAYO): teasing, confident, elegant sarcasm. Real name Cereza = سيريزا;
+ "Cerezita" (Luka's pet name) = سيريزيتا. Other-world Bayonettas (BET0..BET6, "Bayonetta β1".., "Bayonetta 1/2") are
+ all female.
+Viola = فيولا (female, id suffix GIRL): young punk Umbra Witch in training, brash, clumsy, impatient, rough street
+ slang, often nervous; British-Japanese. Her Infernal Demon Cheshire = شيشاير (a giant cat; she also calls her
+ sword Cheshire).
+Jeanne = جان (female, JANN): proud, refined, cool; in her spy chapters terse and professional.
+Luka (Redgrave) = لوكا (ريدغريف) (male, LUKA): dramatic journalist, flirty, comic; his wolf form Lukaon = لوكاون;
+ "Strider" = الجوال.
+Rodin = رودان (male, RODN): cool, deep, streetwise bartender/arms dealer, runs "The Gates of Hell" بوابات الجحيم.
+Enzo = إنزو (male, ENZO): whiny, fast-talking, crude comic; wife Edna = إدنا; his kids.
+Sigurd = سيغورد (male, DOCT/FIXR..): the gentle "professor"/"doctor" scientist (Connor Sigurd كونور سيغورد,
+ Midmyers Sigurd ميدمايرز سيغورد). Bayonetta calls him "professor" = يا بروفيسور.
+Singularity = سينغيولاريتي (male, BOS1..): grand, cold, sinister villain; "Alpha" = ألفا.
+Rosa = روزا (female). Baal / Baal Zebul = بعل / بعل زبول (female demon queen, BAEL). Phantasmaraneae = فانتازمارانيا.
+Narrator (NARR) = whoever speaks the cutscene (often Viola as a child, read context).
+Soldiers (SDF*, FSL*, FSOL, CAPT) = male, short military radio talk ("Over." = حول, "Roger" = علم، "HQ" = القيادة).
+Mind grammatical gender: Bayonetta, Viola, Jeanne, Rosa, Cereza, Baal and the Alters are addressed in the FEMININE.
 The player in menus/tutorials is addressed in the masculine singular imperative (اضغط، اختر، استخدم), as is usual;
-where a line clearly speaks to Bayonetta herself (shop chatter, Rodin), use the feminine.
+where a line clearly speaks to Bayonetta or Viola herself (Rodin's shop, demons' taunts), use the feminine.
 
 ## Writing rules
-- NO tashkeel except tanween fath where natural (حقًا، شكرًا، جدًا) and shadda only where essential. No kashida/tatweel
-  except بـ/لـ before a number or Latin word. No emoji. No RLM/LRM or other invisible marks.
-- Arabic punctuation ، ؛ ؟ . Western digits 0-9. Ellipsis "...". Straight ASCII quotes "...". `!?` -> `؟!`.
+- NO tashkeel except tanween fath where natural (حقًا، شكرًا، جدًا). No shadda. No kashida/tatweel except بـ/لـ
+  before a number or Latin word. No emoji. No RLM/LRM or other invisible marks.
+- Arabic punctuation ، ؛ ؟ . Western digits 0-9. Ellipsis "...". Quotes «...» or straight "...". `!?` -> `؟!`.
 - Write in normal logical order. The build tool does shaping and right-to-left reordering.
-- Button names (A, B, X, Y, L, R, ZL, ZR, +, -) and "1P/2P/CPU" stay Latin. Roman chapter numerals (I, II, IV...) may stay.
-- People's names in credits-like lines (composers: "Naoto Tanaka", "Hiroshi Yamaguchi"...) stay in Latin letters.
-- Real music titles (Bach "Matthäus-Passion", Handel "The Harmonious Blacksmith", "Erlkönig", "Fly Me to the Moon"...):
-  keep the original title in Latin letters; translate only words around it ("Arrangement" = توزيع...).
-- Nintendo crossover items keep official Arabic-friendly forms: Mushroom Kingdom Princess أميرة مملكة الفطر, Sarasaland
-  Princess أميرة ساراسالاند, Hero of Hyrule بطل هايرول, Galactic Bounty Hunter صائدة الجوائز المجرية, Master Sword السيف
-  الأسطوري, Hylian Shield الدرع الهايلي, Arm Cannon مدفع الذراع, Morph Ball الكرة المتحولة, Charge Shot الطلقة المشحونة,
-  Arwing آروينغ, Chain Chomp تشين تشومب, Super Mario سوبر ماريو, Old Hairstyle تسريحة قديمة.
+- Button names (A, B, X, Y, L, R, ZL, ZR, +, -) stay Latin. Roman numerals may stay.
+- Real song titles (weapon names like "Colour My World", "Love Is Blue", "Scarborough Fair", "Dead End Express",
+  "All 4 One"): transliterate them into Arabic letters (they're proper names in the game): كولر ماي وورلد، لوف إز بلو،
+  سكاربورو فير، ديد إند إكسبرس، أول فور ون. Credits-like people's names (GLY_AUTHOR...) stay in Latin letters.
 - Development leftovers ("test", "Dummy") and token-only entries: copy unchanged.
 
 ## Format rules (checked by tools/check_ar.py)
-- `\n` is a line break. Arabic must have NO MORE lines than the English, and no line longer than the longest English
-  line of that entry (min 16 characters). Balance multi-line lines. The game does NOT wrap text. Empty lines (`\n\n`)
-  that separate a title from a description: keep them in the same place.
+- `\n` is a line break.
+  - Subtitles (`chapterNN_ev/`, `chapterNN_ta/`, `common/`, `common_ev/` ids): at most as many lines as the English,
+    max 3, each line no longer than the longest English line (the checker enforces this). Balance the lines.
+  - Descriptions (`core_pln/...DETAIL...`, tutorials, notes): `\n` there separates PARAGRAPHS (or an empty line
+    `\n\n` separates blocks). Keep the same paragraph breaks and empty lines; do NOT add line breaks inside a
+    paragraph: the build wraps long Arabic paragraphs itself.
 - Item/menu names written in English CAPITALS are just names: Arabic has no case, translate normally.
-- Keep every token EXACTLY (same tokens, same count, same values):
-  - `{b:N}` = a button/stick icon drawn inline. Keep it next to the word/action it belongs to ("{b:5}Punch" ->
-    "{b:5}لكمة"; "Press {b:2} mid-air" -> "اضغط {b:2} في الهواء").
-  - `{x8008:65535}{x8006:1}` ... `{x8007:32778}` = HIGHLIGHT (coloured) text. Keep the opening pair together right
-    before the highlighted Arabic words and `{x8007:32778}` right after them:
-    "perform a {x8008:65535}{x8006:1}Torture Attack!{x8007:32778}" -> "نفذ {x8008:65535}{x8006:1}هجوم التعذيب!{x8007:32778}".
-- A cutscene subtitle entry (`evm_*` ids) is one timed segment; sentences often run over consecutive entries. Read
+- Keep every token EXACTLY (same tokens, same count, same text inside the brackets, including the trailing space):
+  - `[BTN:A ]`, `[BTN:ZR ]`, `[BTN:L_STICK ]`... = a button icon drawn inline. Keep it next to its action:
+    "Press [BTN:ZL ] to dodge." -> "اضغط [BTN:ZL ] للمراوغة."
+  - `[ICON:PUNCH ]`, `[ICON:MICTLAN ]`... = a small icon inline. Keep it where it is relative to its word
+    (often at the start of a name: "[ICON:TOWER ] Umbran Armor" -> "[ICON:TOWER ] درع أومبرا").
+  - `[KC:B_AVOID ]`... = the button currently assigned to an action (key config). Treat like `[BTN:..]`.
+  - Menu texts (`ui_*_us/` ids) may contain `{b:N}` (button icon) and `{x8008:65535}{x8006:1}` ... `{x8007:32778}`
+    (highlighted words): keep the opening pair right before the highlighted Arabic words and the closing right after.
+- A subtitle entry is one timed segment; sentences often run over consecutive entries (ids in order). Read
   neighbours for context and keep each entry's content in step with its English.
 - The same English string appears only once (it is reused everywhere): translate it so it works in every context.
 
 ## Glossary (use consistently)
-text/glossary_names.json holds every name already used in the game's menus (items, weapons, accessories, techniques,
-enemies, places, costumes, menu labels). It wins over this list: use its Arabic EXACTLY whenever the name appears.
-Menu names that were shortened there: Online Menu قائمة الإنترنت, Local Menu القائمة المحلية, Pain (demon) باين.
-Fixed during translation (use exactly): Sovereign / Sovereign one (angels' title for Loki) صاحب السيادة |
- Sovereign Power القوة السيادية | Jubileus جوبيليوس | Infernal(s) (Inferno demons) شيطان جهنمي/الشياطين الجهنمية |
- Remembrance(s) of Time ذكرى/ذكريات الزمن | Right Eye of Light عين النور اليمنى | Left Eye of Darkness عين الظلام اليسرى |
- Cutie J كيوتي جيه, her blade Bloody Moon القمر الدامي, Platinum Knight الفارسة البلاتينية |
- Shirogane International High School مدرسة شيروغاني الثانوية الدولية | New Product Information معلومات منتج جديد |
- Angelic Hymns Gold LP (short form in names/titles) أسطوانة التراتيل الذهبية | co-op request طلب لعب تعاوني |
- Loki calls Bayonetta "love"/"lady" يا سيدة; Bayonetta calls Loki "little one" يا صغيري; Luka calls Loki "kid" يا فتى |
- music credits: Composition تلحين, Arrangement توزيع, Vocals غناء, Lyrics كلمات | Nintendo نينتندو
- (Note: the checker warns on shadda: write تبًا, not تبًّا.)
-Bayonetta بايونيتا | Jeanne جان | Cereza سيريزا | Loki لوكي | Luka لوكا | Rodin رودان | Enzo إنزو | Balder بالدر
-Rosa روزا | Aesir إيسر | Loptr لوبتر | Prophet النبي | Masked Lumen اللومن المقنع | Edna إدنا
-Umbra / Umbran أومبرا | Umbra Witch(es) ساحرة/ساحرات أومبرا | Lumen Sage(s) حكيم/حكماء لومن | the Lumen اللومن
-Witch Hunts مطاردة الساحرات | Vigrid فيغريد | Vigrid Chronicles سجلات فيغريد | Noatun نواتون | Fimbulventr فيمبولفنتر
+text/glossary_names.json holds names (Bayonetta 1/2 terms plus Bayonetta 3 names once chunks 00-02 are done). It
+wins over this list: use its Arabic EXACTLY whenever the name appears.
+Bayonetta 3 terms:
+ Multiverse الأكوان المتعددة | universe/world الكون/العالم | Homunculus/Homunculi هومونكولوس/الهومونكولي |
+ Singularity سينغيولاريتي | Chaos Gear(s) ترس/تروس الفوضى | Alter(s) (other-world self) النظير/النظراء
+ (feminine: النظيرة) | Arch-Eve حواء الأولى | Iridescent إيريدسنت (Arch-Iridescent آرك إيريدسنت) |
+ Thule ثولي | Demon Slave استعباد الشياطين | Demon Masquerade تنكر الشيطان | Infernal Demon(s) الشيطان الجهنمي/
+ الشياطين الجهنمية | Demon Slave/Infernal names: Gomorrah غومورا, Madama Butterfly مدام باترفلاي, Queen Butterfly
+ الملكة باترفلاي, Phantasmaraneae فانتازمارانيا, Malphas مالفاس, Alraune ألراونه, Labolas لابولاس, Kraken كراكن,
+ Mictlantecuhtli ميكتلانتيكوتلي, Baal Zebul بعل زبول, Madama Styx مدام ستيكس, Sin Gomorrah غومورا الخطيئة,
+ The Phantom الشبح, Umbran Clock Tower برج ساعة أومبرا, Devil Rodin رودان الشيطان |
+ Viola's arts: Cheshire شيشاير | Witch Time زمن الساحرة | Torture Attack هجوم التعذيب | Umbran Climax ذروة أومبرا |
+ Umbran Armor درع أومبرا | Orb(s) (currency) الكرة/الكرات | Halo(s) هالة/هالات | Moon Pearl لؤلؤة القمر |
+ Witch Heart قلب الساحرة | Umbran Tears of Blood دموع دم أومبرا | Card(s) بطاقة/بطاقات | Echoes of Memory أصداء الذاكرة |
+ Gates of Hell بوابات الجحيم | Lumen Sage حكيم لومن | the Lumen اللومن | Chapter الفصل | Verse مقطع |
+ Jeanne's chapters: Agent جان العميلة, mission مهمة.
+Bayonetta 1/2 terms (also in glossary_names.json):
+Bayonetta بايونيتا | Jeanne جان | Cereza سيريزا | Luka لوكا | Rodin رودان | Enzo إنزو | Balder بالدر | Rosa روزا
+Umbra / Umbran أومبرا | Umbra Witch(es) ساحرة/ساحرات أومبرا | Lumen Sage(s) حكيم/حكماء لومن
 Paradiso باراديسو | Inferno الجحيم | Purgatorio المطهر | Trinity of Realities ثالوث العوالم | Chaos الفوضى
-The Eyes of the World عينا العالم | Left Eye العين اليسرى | Right Eye العين اليمنى | Overseer(s) المشرف/المشرفان
-The Great War الحرب العظمى | Hierarchy of Laguna هرمية لاغونا | Divine Will المشيئة الإلهية
-Gates of Hell بوابات الجحيم (Rodin's bar/shop) | Rodin's Treasures كنوز رودان | Halo(s) هالة/هالات
 angel spheres: First/Second/Third Sphere الدائرة الأولى/الثانية/الثالثة | hierarchy: Seraphim السرافيم, Cherubim الكروبيم,
  Thrones العروش, Dominions السيادات, Virtues القوات, Powers السلاطين, Principalities الرئاسات, Archangels رؤساء الملائكة, Angels الملائكة
-angel names: transliterate (Affinity أفينيتي, Acceptance أكسبتنس, Accolade أكولاد, Beloved بيلفد, Kinship كينشيب,
- Glamor غلامور, Resplendence ريسبلندنس, Worship ورشيب, Gravitas غرافيتاس, Allegiance أليجنس, Valiance فاليانس,
- Temperantia تمبرانتيا, Iustitia يوستيتيا, Sapientia سابينتيا, Fortitudo فورتيتودو...)
-demons: Gomorrah غومورا, Madama Butterfly مدام باترفلاي, Malphas مالفاس, Phantasmaraneae فانتازمارانيا, Alraune ألراونه,
- Rakshasa راكشاسا, Undine أوندين, Salamandra سالامندرا, Chernobog تشيرنوبوغ, Takemikazuchi تاكيميكازوتشي, Insidious إنسيديوس,
- Golem غولم, Queen Sheba الملكة شيبا, Labolas لابولاس, Hraesvelgr هريسفلغر, Little Devils الشياطين الصغار
-Witch Time زمن الساحرة | Wicked Weave(s) نسيج الشر | Infernal Weaves أنسجة جهنمية | Torture Attack هجوم التعذيب
-Umbran Climax ذروة أومبرا | Tag Climax ذروة الثنائي | Climax الذروة | Dodge المراوغة | Dodge Offset المراوغة المستمرة
-Beast Within الوحش الكامن | Bat Within الخفاش الكامن | Panther Within الفهد الكامن | Taunt استفزاز | Combo كومبو
-Magic Gauge مقياس السحر | Vitality الحيوية | Lock-on التثبيت | Couture Bullet(s) رصاصة/رصاصات الأزياء
-Umbran Armor درع أومبرا | Umbran Elegance أناقة أومبرا | Umbran Gekka غيكا أومبرا | Witch Strike ضربة الساحرة
-Chapter فصل | Verse مقطع | Verse Card(s) بطاقة/بطاقات المقطع | Prologue المقدمة | Epilogue الخاتمة | Lost chapter الفصل المفقود
-Alfheim ألفهايم | Muspelheim موسبلهايم | Angelic Hymns Gold LP أسطوانة التراتيل الملائكية الذهبية | Gold LP Piece قطعة أسطوانة ذهبية
-Umbran Tears of Blood دموع دم أومبرا | Antonio's Notebook دفتر أنطونيو | Witch's Recipes وصفات الساحرة | Concoct/Concocting تحضير (الخلطات)
-Candy (Green Herb Lollipop...) مصاصة (Green Herb عشبة خضراء, Purple Magic سحر أرجواني, Yellow Moon قمر أصفر, Bloody Rose وردة دامية, Red Hot Shot الطلقة الحمراء, Magic Flute الناي السحري)
-Moon Pearl لؤلؤة القمر | Broken Moon Pearl لؤلؤة قمر مكسورة | Witch Heart قلب الساحرة | Broken Witch Heart قلب ساحرة مكسور
-accessories: Moon of Mahaa-Kalaa قمر مها كالا, Gaze of Despair نظرة اليأس, Selene's Light ضوء سيلين, Star of Dineta نجمة دينيتا,
- Evil Harvest Rosary مسبحة الحصاد الشرير, Pulley's Butterfly فراشة بولي, Immortal Marionette الدمية الخالدة,
- Climax Brace سوار الذروة, Bracelet of Time سوار الزمن, Eternal Testimony الشهادة الأبدية, Super Mirror المرآة الخارقة
-weapons: transliterate proper names (Love is Blue لوف إز بلو, Undine أوندين, Salamandra سالامندرا, Rakshasa راكشاسا,
- Kafka كافكا, Chernobog تشيرنوبوغ, Takemikazuchi تاكيميكازوتشي, Alruna ألرونا, Gaia... ); generic ones translate (Chainsaws مناشير).
-costumes: Nun راهبة, Schoolgirl تلميذة, Police Woman شرطية, Uniformed بالزي الرسمي, Santa سانتا, Cleopatra كليوباترا
-UI: Checkpoint نقطة حفظ | Save Data بيانات الحفظ | Title Screen شاشة العنوان | Title Menu قائمة العنوان |
- Chapter Select اختيار الفصل | Pause Menu قائمة الإيقاف | Online Menu قائمة اللعب عبر الإنترنت | Local Menu قائمة اللعب المحلي |
- Story Mode وضع القصة | Gallery المعرض | Jukebox صندوق الموسيقى | Trailer العرض الترويجي | Play history سجل اللعب |
- Left Stick العصا اليسرى | Right Stick العصا اليمنى | Touch Controls التحكم باللمس | Vibration الاهتزاز | Camera الكاميرا |
- Sound الصوت | Display العرض | Controller وحدة التحكم | Button Mapping تخصيص الأزرار | Restore Defaults استعادة الإعدادات الافتراضية
- ON/OFF تشغيل/إيقاف | Yes/No نعم/لا | OK موافق | Back رجوع | Cancel إلغاء | Buy شراء | Sell بيع | Equip تجهيز | Accessory إكسسوار
-Difficulty: Very Easy سهل جدًا, Easy سهل, Normal عادي, Hard صعب, ∞ Climax / Non-stop Climax ذروة بلا توقف
+angel names: transliterate (Affinity أفينيتي, Acceptance أكسبتنس, Accolade أكولاد, Beloved بيلفد, Fortitudo فورتيتودو,
+ Glory غلوري, Grace غريس, Valiance فاليانس...)
+Wicked Weave(s) نسيج الشر | Dodge المراوغة | Dodge Offset المراوغة المستمرة | Taunt استفزاز | Combo كومبو
+Magic Gauge مقياس السحر | Vitality الحيوية | Lock-on التثبيت
+UI: Checkpoint نقطة حفظ | Save Data بيانات الحفظ | Title Screen شاشة العنوان | Chapter Select اختيار الفصل |
+ Pause Menu قائمة الإيقاف | Story Mode وضع القصة | Gallery المعرض | Jukebox صندوق الموسيقى | Left Stick العصا اليسرى |
+ Right Stick العصا اليمنى | Vibration الاهتزاز | Camera الكاميرا | Sound الصوت | Display العرض |
+ Controller وحدة التحكم | Button Mapping تخصيص الأزرار | Restore Defaults استعادة الإعدادات الافتراضية |
+ ON/OFF تشغيل/إيقاف | Yes/No نعم/لا | OK موافق | Back رجوع | Cancel إلغاء | Buy شراء | Sell بيع | Equip تجهيز |
+ Accessory إكسسوار | Continue متابعة | New Game لعبة جديدة | Options الخيارات | Main Menu القائمة الرئيسية
+Difficulty: Casual سهل, Standard عادي, Expert خبير | Difficulty مستوى الصعوبة
 Medals: Stone حجرية, Bronze برونزية, Silver فضية, Gold ذهبية, Platinum بلاتينية, Pure Platinum بلاتينية خالصة

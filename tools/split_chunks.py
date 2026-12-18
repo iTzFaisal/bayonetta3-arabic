@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--no-names", action="store_true")
     ap.add_argument("--newline", default="\n")
     ap.add_argument("--tokens", default=DEFAULT_TOKENS)
+    ap.add_argument("--sort", action="store_true", help="order entries by id (keeps subtitle conversations together)")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     tok = re.compile(a.tokens)
@@ -40,6 +41,8 @@ def main():
 
     raw = json.load(open(a.en, encoding="utf-8"))
     en = {k: (v["en"] if isinstance(v, dict) else v) for k, v in raw.items()}
+    if a.sort:
+        en = dict(sorted(en.items()))
     vis = lambda s: tok.sub("", s)  # noqa: E731
     keyrx = re.compile(a.names_key) if a.names_key else None
 

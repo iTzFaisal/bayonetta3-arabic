@@ -64,6 +64,44 @@ ARABIC_CHARS = re.compile('[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufeff]')
 TAG_SPLIT = re.compile(r'(\[[A-Z_]+:[^\]]*\])')
 
 
+BOX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boxwidth.json')))
+BOX_DEFAULT = 400
+
+
+def box_group(stem, label):
+    """label group -> key of boxwidth.json (made by work/boxwidth.py from the Japanese text, which is hand-broken to
+    fill each box: the widest Japanese lines give the box width in font 2 texels)."""
+    if stem.startswith('chapter') or stem.startswith('common'):
+        return 'SUBS'
+    return stem + ':' + re.sub(r'(_?[0-9]+[A-Za-z]?)+$', '', re.sub(r'_[0-9A-Z]{1,3}_[0-9]+.*$', '', label))
+
+
+def vwidth(logical):
+    return ftb_build.line_width(2, convert(logical, token_re=PTD_TOKEN, state_keys=(), number_keys=(), word_keys=())
+                                .translate(ftb_build.PUNCT_MAP), PTD_TOKEN)
+
+
+def wrap(ar, box, report=None):
+    """Break logical Arabic lines wider than the box at spaces (the engine's own wrap breaks RTL order)."""
+    out = []
+    for line in ar.split('\n'):
+        if not ARABIC_CHARS.search(line) or vwidth(line) <= box:
+            out.append(line)
+            continue
+        words = line.split(' ')
+        cur = words[0]
+        for w in words[1:]:
+            if vwidth(cur + ' ' + w) <= box:
+                cur += ' ' + w
+            else:
+                out.append(cur)
+                cur = w
+        out.append(cur)
+        if report is not None:
+            report['wrapped'] = report.get('wrapped', 0) + 1
+    return '\n'.join(out)
+
+
 def ptd_visual(ar):
     """logical Arabic -> visual presentation forms, CRLF lines. Latin punctuation inside Arabic lines becomes private-use
     look-alikes (ftb_build.PUNCT): the engine applies Japanese line rules (kinsoku), and a line that starts with '.'
@@ -89,7 +127,9 @@ def build_ptd(en, ar, files, report):
     by_file = {}
     for o in occ:
         if o[0] == 'ptd' and o[-1] in ar:
-            by_file.setdefault(o[1], {})[o[2]] = ptd_visual(ar[o[-1]])
+            stem = os.path.basename(o[1])[:-len('_USen.bin')]
+            box = BOX.get(box_group(stem, o[2]), BOX_DEFAULT)
+            by_file.setdefault(o[1], {})[o[2]] = ptd_visual(wrap(ar[o[-1]], box, report))
     chars = set()
     for p, tr in sorted(by_file.items()):
         t = ptd.Ptd(open(p, 'rb').read())
