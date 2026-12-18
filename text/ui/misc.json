@@ -1,0 +1,778 @@
+{
+ "CORE_ANGEL_CLASS_01": {
+  "en": "Third Sphere Angels",
+  "ar": "ملائكة الدائرة الثالثة"
+ },
+ "CORE_ANGEL_CLASS_02": {
+  "en": "Second Sphere Powers",
+  "ar": "سلاطين الدائرة الثانية"
+ },
+ "CORE_ANGEL_CLASS_03": {
+  "en": "Second Sphere Virtues",
+  "ar": "قوات الدائرة الثانية"
+ },
+ "CORE_ANGEL_CLASS_04": {
+  "en": "Second Sphere Virtues",
+  "ar": "قوات الدائرة الثانية"
+ },
+ "CORE_ANGEL_CLASS_05": {
+  "en": "Third Sphere Angels",
+  "ar": "ملائكة الدائرة الثالثة"
+ },
+ "CORE_ANGEL_CLASS_06": {
+  "en": "Third Sphere Archangels",
+  "ar": "رؤساء ملائكة الدائرة الثالثة"
+ },
+ "CORE_ANGEL_CLASS_07": {
+  "en": "First Sphere Cherubim",
+  "ar": "كروبيم الدائرة الأولى"
+ },
+ "CORE_ANGEL_CLASS_08": {
+  "en": "Auditio",
+  "ar": "أوديتيو"
+ },
+ "CORE_ANGEL_NAME_01": {
+  "en": "Affinity",
+  "ar": "أفينيتي"
+ },
+ "CORE_ANGEL_NAME_02": {
+  "en": "Beloved",
+  "ar": "بيلفد"
+ },
+ "CORE_ANGEL_NAME_03": {
+  "en": "Grace",
+  "ar": "غريس"
+ },
+ "CORE_ANGEL_NAME_04": {
+  "en": "Glory",
+  "ar": "غلوري"
+ },
+ "CORE_ANGEL_NAME_05": {
+  "en": "Acceptance",
+  "ar": "أكسبتنس"
+ },
+ "CORE_ANGEL_NAME_06": {
+  "en": "Accolade",
+  "ar": "أكولاد"
+ },
+ "CORE_ANGEL_NAME_07": {
+  "en": "Valiance",
+  "ar": "فاليانس"
+ },
+ "CORE_ANGEL_NAME_08": {
+  "en": "Fortitudo",
+  "ar": "فورتيتودو"
+ },
+ "CORE_BEAST_ALIAS_01": {
+  "en": "Mistress of Atrocity",
+  "ar": "سيدة الفظائع"
+ },
+ "CORE_BEAST_ALIAS_02": {
+  "en": "Devourer of the Divine",
+  "ar": "آكل الآلهة"
+ },
+ "CORE_BEAST_ALIAS_03": {
+  "en": "Spinner of Flame",
+  "ar": "ناسج اللهب"
+ },
+ "CORE_BEAST_ALIAS_04": {
+  "en": "Harbinger of Finality",
+  "ar": "نذير الخاتمة"
+ },
+ "CORE_BEAST_ALIAS_05": {
+  "en": "Destroyer of Fates",
+  "ar": "مدمر الأقدار"
+ },
+ "CORE_BEAST_ALIAS_06": {
+  "en": "Empress of the Fathoms",
+  "ar": "إمبراطورة الأعماق"
+ },
+ "CORE_BEAST_ALIAS_07": {
+  "en": "Presser of Destruction",
+  "ar": "ضاغط الدمار"
+ },
+ "CORE_BEAST_ALIAS_08": {
+  "en": "Whisperer of Insanity",
+  "ar": "هامسة الجنون"
+ },
+ "CORE_BEAST_ALIAS_09": {
+  "en": "Charger of the Crimson Rim",
+  "ar": "شاحن الحافة القرمزية"
+ },
+ "CORE_BEAST_ALIAS_10": {
+  "en": "Despot of the Sullen Maw",
+  "ar": "طاغية الفم الكئيب"
+ },
+ "CORE_BEAST_ALIAS_11": {
+  "en": "Spire of the Forbidden",
+  "ar": "برج المحرم"
+ },
+ "CORE_BEAST_ALIAS_12": {
+  "en": "The Infinite One",
+  "ar": "اللامتناهي"
+ },
+ "CORE_BEAST_ALIAS_13": {
+  "en": "The Lost Outcast",
+  "ar": "المنبوذ التائه"
+ },
+ "CORE_BEAST_ALIAS_14": {
+  "en": "Decider of Ends",
+  "ar": "مقرر النهايات"
+ },
+ "CORE_BEAST_ALIAS_15": {
+  "en": "Protector of Time",
+  "ar": "حامي الزمن"
+ },
+ "CORE_BEAST_ALIAS_91": {
+  "en": "Lady of Onyx Brilliance",
+  "ar": "سيدة الجزع المتلألئة"
+ },
+ "CORE_BEAST_ALIAS_92": {
+  "en": "Font of Devastation",
+  "ar": "ينبوع الدمار"
+ },
+ "CORE_BEAST_ALIAS_93": {
+  "en": "Igniter of Creation",
+  "ar": "مضرم الخلق"
+ },
+ "CORE_BEAST_ALIAS_94": {
+  "en": "Siren of Creeping Plague",
+  "ar": "حورية الطاعون الزاحف"
+ },
+ "CORE_BEAST_ALIAS_96": {
+  "en": "Siren of Creeping Plague",
+  "ar": "حورية الطاعون الزاحف"
+ },
+ "CORE_BEAST_NAME_01": {
+  "en": "Madama Butterfly",
+  "ar": "مدام باترفلاي"
+ },
+ "CORE_BEAST_NAME_02": {
+  "en": "Gomorrah",
+  "ar": "غومورا"
+ },
+ "CORE_BEAST_NAME_03": {
+  "en": "Phantasmaraneae",
+  "ar": "فانتازمارانيا"
+ },
+ "CORE_BEAST_NAME_04": {
+  "en": "Malphas",
+  "ar": "مالفاس"
+ },
+ "CORE_BEAST_NAME_05": {
+  "en": "Labolas",
+  "ar": "لابولاس"
+ },
+ "CORE_BEAST_NAME_06": {
+  "en": "Baal",
+  "ar": "بعل"
+ },
+ "CORE_BEAST_NAME_07": {
+  "en": "Mictlantecuhtli",
+  "ar": "ميكتلانتيكوتلي"
+ },
+ "CORE_BEAST_NAME_08": {
+  "en": "Alraune",
+  "ar": "ألراونه"
+ },
+ "CORE_BEAST_NAME_09": {
+  "en": "Wartrain Gouon",
+  "ar": "قطار الحرب غوون"
+ },
+ "CORE_BEAST_NAME_10": {
+  "en": "Kraken",
+  "ar": "كراكن"
+ },
+ "CORE_BEAST_NAME_11": {
+  "en": "Umbran Clock Tower",
+  "ar": "برج ساعة أومبرا"
+ },
+ "CORE_BEAST_NAME_12": {
+  "en": "Devil Rodin",
+  "ar": "رودان الشيطان"
+ },
+ "CORE_BEAST_NAME_13": {
+  "en": "Cheshire",
+  "ar": "شيشاير"
+ },
+ "CORE_BEAST_NAME_14": {
+  "en": "Madama Styx",
+  "ar": "مدام ستيكس"
+ },
+ "CORE_BEAST_NAME_15": {
+  "en": "Madama Khepri",
+  "ar": "مدام خيبري"
+ },
+ "CORE_BEAST_NAME_16": {
+  "en": "Formation Y",
+  "ar": "التشكيل Y"
+ },
+ "CORE_BEAST_NAME_17": {
+  "en": "Formation X",
+  "ar": "التشكيل X"
+ },
+ "CORE_BEAST_NAME_18": {
+  "en": "Cluster Mode",
+  "ar": "وضع العنقود"
+ },
+ "CORE_BEAST_NAME_19": {
+  "en": "Umbran Armor",
+  "ar": "درع أومبرا"
+ },
+ "CORE_BEAST_NAME_91": {
+  "en": "Queen Butterfly",
+  "ar": "الملكة باترفلاي"
+ },
+ "CORE_BEAST_NAME_92": {
+  "en": "Sin Gomorrah",
+  "ar": "غومورا الخطيئة"
+ },
+ "CORE_BEAST_NAME_93": {
+  "en": "The Phantom",
+  "ar": "الشبح"
+ },
+ "CORE_BEAST_NAME_94": {
+  "en": "Baal Zebul",
+  "ar": "بعل زبول"
+ },
+ "CORE_BOSS_ALIAS_01": {
+  "en": "Twilight Wanderer",
+  "ar": "هائم الشفق"
+ },
+ "CORE_BOSS_ALIAS_02": {
+  "en": "Vengeful Revealer",
+  "ar": "كاشف الانتقام"
+ },
+ "CORE_BOSS_ALIAS_03": {
+  "en": "Caster of Strife",
+  "ar": "باذر الشقاق"
+ },
+ "CORE_BOSS_NAME_01": {
+  "en": "Strider",
+  "ar": "الجوال"
+ },
+ "CORE_BOSS_NAME_02": {
+  "en": "Dark Adam",
+  "ar": "آدم المظلم"
+ },
+ "CORE_BOSS_NAME_03": {
+  "en": "Dark Eve",
+  "ar": "حواء المظلمة"
+ },
+ "CORE_CHARA_ALIAS_01": {
+  "en": "The Witch of Genesis",
+  "ar": "ساحرة التكوين"
+ },
+ "CORE_CHARA_ALIAS_02": {
+  "en": "The Untested Firebrand",
+  "ar": "الثائرة المبتدئة"
+ },
+ "CORE_CHARA_ALIAS_03": {
+  "en": "The Platinum Witch",
+  "ar": "الساحرة البلاتينية"
+ },
+ "CORE_CHARA_ALIAS_04": {
+  "en": "The Driven Journalist",
+  "ar": "الصحفي الطموح"
+ },
+ "CORE_CHARA_ALIAS_05": {
+  "en": "Armsmith Supreme",
+  "ar": "صانع الأسلحة الأعظم"
+ },
+ "CORE_CHARA_ALIAS_06": {
+  "en": "Bumbling Broker",
+  "ar": "السمسار الأخرق"
+ },
+ "CORE_CHARA_ALIAS_07": {
+  "en": "Vanguard of the Resistance",
+  "ar": "طليعة المقاومة"
+ },
+ "CORE_CHARA_ALIAS_08": {
+  "en": "Student of the Multiverse",
+  "ar": "تلميذة الأكوان المتعددة"
+ },
+ "CORE_CHARA_ALIAS_09": {
+  "en": "The Crafted Tyrant",
+  "ar": "الطاغية المصنوع"
+ },
+ "CORE_CHARA_ALIAS_10": {
+  "en": "The Indomitable Witch",
+  "ar": "الساحرة التي لا تقهر"
+ },
+ "CORE_CHARA_ALIAS_11": {
+  "en": "The Street-Smart Witch",
+  "ar": "الساحرة الفطنة"
+ },
+ "CORE_CHARA_ALIAS_12": {
+  "en": "The One-Eyed Witch",
+  "ar": "الساحرة ذات العين الواحدة"
+ },
+ "CORE_CHARA_ALIAS_13": {
+  "en": "The Cloistered Witch",
+  "ar": "الساحرة المنعزلة"
+ },
+ "CORE_CHARA_ALIAS_14": {
+  "en": "The Phantom Thief Witch",
+  "ar": "الساحرة اللصة الطيف"
+ },
+ "CORE_CHARA_ALIAS_15": {
+  "en": "The Witch in Remembrance",
+  "ar": "ساحرة الذكرى"
+ },
+ "CORE_CHARA_ALIAS_16": {
+  "en": "The Witch with Discerning Eyes",
+  "ar": "الساحرة ذات العينين الثاقبتين"
+ },
+ "CORE_CHARA_ALIAS_17": {
+  "en": "The Unwavering Witch",
+  "ar": "الساحرة التي لا تتزعزع"
+ },
+ "CORE_CHARA_ALIAS_18": {
+  "en": "The Witch of Steel",
+  "ar": "الساحرة الفولاذية"
+ },
+ "CORE_CHARA_ALIAS_19": {
+  "en": "The Talkative Soldier",
+  "ar": "الجندي الثرثار"
+ },
+ "CORE_CHARA_ALIAS_20": {
+  "en": "The Defective Detective",
+  "ar": "المحقق المعيب"
+ },
+ "CORE_CHARA_ALIAS_21": {
+  "en": "The Wandering King of Twilight",
+  "ar": "ملك الشفق التائه"
+ },
+ "CORE_CHARA_ALIAS_22": {
+  "en": "Protectors of β 1 Japan",
+  "ar": "حماة اليابان β1"
+ },
+ "CORE_CHARA_ALIAS_23": {
+  "en": "Protectors of β 2 China",
+  "ar": "حماة الصين β2"
+ },
+ "CORE_CHARA_ALIAS_24": {
+  "en": "Protectors of β 4 France",
+  "ar": "حماة فرنسا β4"
+ },
+ "CORE_CHARA_NAME_01": {
+  "en": "Bayonetta",
+  "ar": "بايونيتا"
+ },
+ "CORE_CHARA_NAME_02": {
+  "en": "Viola",
+  "ar": "فيولا"
+ },
+ "CORE_CHARA_NAME_03": {
+  "en": "Jeanne",
+  "ar": "جان"
+ },
+ "CORE_CHARA_NAME_04": {
+  "en": "Luka Redgrave",
+  "ar": "لوكا ريدغريف"
+ },
+ "CORE_CHARA_NAME_05": {
+  "en": "Rodin",
+  "ar": "رودان"
+ },
+ "CORE_CHARA_NAME_06": {
+  "en": "Enzo",
+  "ar": "إنزو"
+ },
+ "CORE_CHARA_NAME_07": {
+  "en": "Connor Sigurd",
+  "ar": "كونور سيغورد"
+ },
+ "CORE_CHARA_NAME_08": {
+  "en": "Midmyers Sigurd",
+  "ar": "ميدمايرز سيغورد"
+ },
+ "CORE_CHARA_NAME_09": {
+  "en": "Singularity",
+  "ar": "سينغيولاريتي"
+ },
+ "CORE_CHARA_NAME_10": {
+  "en": "Bayonetta β0",
+  "ar": "بايونيتا β0"
+ },
+ "CORE_CHARA_NAME_11": {
+  "en": "Bayonetta β1",
+  "ar": "بايونيتا β1"
+ },
+ "CORE_CHARA_NAME_12": {
+  "en": "Bayonetta β2",
+  "ar": "بايونيتا β2"
+ },
+ "CORE_CHARA_NAME_13": {
+  "en": "Bayonetta β3",
+  "ar": "بايونيتا β3"
+ },
+ "CORE_CHARA_NAME_14": {
+  "en": "Bayonetta β4",
+  "ar": "بايونيتا β4"
+ },
+ "CORE_CHARA_NAME_15": {
+  "en": "Bayonetta 1",
+  "ar": "بايونيتا 1"
+ },
+ "CORE_CHARA_NAME_16": {
+  "en": "Bayonetta 2",
+  "ar": "بايونيتا 2"
+ },
+ "CORE_CHARA_NAME_17": {
+  "en": "Jeanne β3",
+  "ar": "جان β3"
+ },
+ "CORE_CHARA_NAME_18": {
+  "en": "Rosa β4",
+  "ar": "روزا β4"
+ },
+ "CORE_CHARA_NAME_19": {
+  "en": "Enzo β 2",
+  "ar": "إنزو β2"
+ },
+ "CORE_CHARA_NAME_20": {
+  "en": "Enzo β 4",
+  "ar": "إنزو β4"
+ },
+ "CORE_CHARA_NAME_21": {
+  "en": "Lukaon",
+  "ar": "لوكاون"
+ },
+ "CORE_CHARA_NAME_22": {
+  "en": "JDF Soldier β 1",
+  "ar": "جندي الدفاع الذاتي β1"
+ },
+ "CORE_CHARA_NAME_23": {
+  "en": "Chinese Soldier β 2",
+  "ar": "جندي صيني β2"
+ },
+ "CORE_CHARA_NAME_24": {
+  "en": "French Soldier β 4",
+  "ar": "جندي فرنسي β4"
+ },
+ "CORE_DEMON_ALIAS_01": {
+  "en": "CRAVER OF HATRED",
+  "ar": "مشتهي الكراهية"
+ },
+ "CORE_DEMON_ALIAS_02": {
+  "en": "DRIVER OF AGONY",
+  "ar": "باعث العذاب"
+ },
+ "CORE_DEMON_NAME_01": {
+  "en": "Hideous",
+  "ar": "هيديوس"
+ },
+ "CORE_DEMON_NAME_02": {
+  "en": "Pain",
+  "ar": "باين"
+ },
+ "CORE_GOLEM_ALIAS_01": {
+  "en": "Occult Device",
+  "ar": "أداة السحر الخفي"
+ },
+ "CORE_GOLEM_NAME_01": {
+  "en": "Golem",
+  "ar": "غولم"
+ },
+ "CORE_HOMUN_ALIAS_01": {
+  "en": "Light Humanoid Generic Module",
+  "ar": "بشري الهيئة خفيف\nوحدة عامة"
+ },
+ "CORE_HOMUN_ALIAS_02": {
+  "en": "Light Humanoid Assault Unit",
+  "ar": "بشري الهيئة خفيف\nوحدة اقتحام"
+ },
+ "CORE_HOMUN_ALIAS_03": {
+  "en": "Light Ranged Support Unit",
+  "ar": "وحدة دعم\nخفيفة بعيدة المدى"
+ },
+ "CORE_HOMUN_ALIAS_04": {
+  "en": "Light Ranged Support Unit",
+  "ar": "وحدة دعم\nخفيفة بعيدة المدى"
+ },
+ "CORE_HOMUN_ALIAS_05": {
+  "en": "Light Aerial Unit",
+  "ar": "وحدة جوية\nخفيفة"
+ },
+ "CORE_HOMUN_ALIAS_06": {
+  "en": "Parasitic Control Module",
+  "ar": "وحدة تحكم\nطفيلية"
+ },
+ "CORE_HOMUN_ALIAS_07": {
+  "en": "Light Behavioral Prediction Unit",
+  "ar": "وحدة تنبؤ\nسلوكي خفيفة"
+ },
+ "CORE_HOMUN_ALIAS_08": {
+  "en": "Heavy Humanoid Combat Unit",
+  "ar": "بشري الهيئة ثقيل\nوحدة قتال"
+ },
+ "CORE_HOMUN_ALIAS_09": {
+  "en": "Heavy Humanoid Combat Unit",
+  "ar": "بشري الهيئة ثقيل\nوحدة قتال"
+ },
+ "CORE_HOMUN_ALIAS_10": {
+  "en": "Light Flotation Combat Unit",
+  "ar": "وحدة قتال\nعائمة خفيفة"
+ },
+ "CORE_HOMUN_ALIAS_11": {
+  "en": "Light Flotation Combat Unit",
+  "ar": "وحدة قتال\nعائمة خفيفة"
+ },
+ "CORE_HOMUN_ALIAS_12": {
+  "en": "Heavy Enhanced Armor Unit",
+  "ar": "وحدة دروع\nمعززة ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_13": {
+  "en": "Heavy Humanoid Decisive Unit",
+  "ar": "بشري الهيئة ثقيل\nوحدة حاسمة"
+ },
+ "CORE_HOMUN_ALIAS_14": {
+  "en": "Heavy Bestial Decisive Unit",
+  "ar": "وحشية ثقيلة\nوحدة حاسمة"
+ },
+ "CORE_HOMUN_ALIAS_15": {
+  "en": "Heavy Bestial Decisive Unit",
+  "ar": "وحشية ثقيلة\nوحدة حاسمة"
+ },
+ "CORE_HOMUN_ALIAS_16": {
+  "en": "Heavy Monitoring Interception Unit",
+  "ar": "وحدة رصد\nواعتراض ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_17": {
+  "en": "Heavy Distraction Support Unit",
+  "ar": "وحدة دعم\nوتشتيت ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_18": {
+  "en": "Heavy Covert Combat Unit",
+  "ar": "وحدة قتال\nسرية ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_19": {
+  "en": "Heavy Assault Combat Unit",
+  "ar": "وحدة قتال\nواقتحام ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_20": {
+  "en": "Heavy Adaptive Combat Unit",
+  "ar": "وحدة قتال\nمتكيفة ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_21": {
+  "en": "Mega Aerial Fortress",
+  "ar": "حصن جوي\nضخم"
+ },
+ "CORE_HOMUN_ALIAS_22": {
+  "en": "Light Memory Unit",
+  "ar": "وحدة ذاكرة\nخفيفة"
+ },
+ "CORE_HOMUN_ALIAS_23": {
+  "en": "Humanoid Module Generation Unit",
+  "ar": "وحدة توليد\nوحدات بشرية"
+ },
+ "CORE_HOMUN_ALIAS_24": {
+  "en": "Chemical Weapon Dissemination Unit",
+  "ar": "وحدة نشر\nأسلحة كيميائية"
+ },
+ "CORE_HOMUN_ALIAS_25": {
+  "en": "Barrier Generation Unit",
+  "ar": "وحدة توليد\nالحواجز"
+ },
+ "CORE_HOMUN_ALIAS_26": {
+  "en": "Mega Aerial Raid Unit",
+  "ar": "وحدة غارة\nجوية ضخمة"
+ },
+ "CORE_HOMUN_ALIAS_27": {
+  "en": "Emergency Interceptor Unit",
+  "ar": "وحدة اعتراض\nطارئة"
+ },
+ "CORE_HOMUN_ALIAS_28": {
+  "en": "Giga Behemoth Decisive Unit",
+  "ar": "بهيموث جيجا\nوحدة حاسمة"
+ },
+ "CORE_HOMUN_ALIAS_29": {
+  "en": "Mega Humanoid Exothermal Decisive Unit",
+  "ar": "بشري الهيئة ضخم\nوحدة حاسمة حرارية"
+ },
+ "CORE_HOMUN_ALIAS_30": {
+  "en": "Mega Humanoid Aerial Decisive Unit",
+  "ar": "بشري الهيئة ضخم\nوحدة حاسمة جوية"
+ },
+ "CORE_HOMUN_ALIAS_31": {
+  "en": "Heavy Tandem Combat Unit",
+  "ar": "وحدة قتال\nترادفية ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_32": {
+  "en": "Heavy Tandem Combat Unit",
+  "ar": "وحدة قتال\nترادفية ثقيلة"
+ },
+ "CORE_HOMUN_ALIAS_33": {
+  "en": "Giga Cryptid Decisive Unit",
+  "ar": "مخلوق خفي جيجا\nوحدة حاسمة"
+ },
+ "CORE_HOMUN_ALIAS_34": {
+  "en": "DCH-AN-3G-H6554823",
+  "ar": "DCH-AN-3G-H6554823"
+ },
+ "CORE_HOMUN_ALIAS_35": {
+  "en": "DCH-AN-3G-H6554823",
+  "ar": "DCH-AN-3G-H6554823"
+ },
+ "CORE_HOMUN_ALIAS_36": {
+  "en": "DCH-AN-3G-H6554823",
+  "ar": "DCH-AN-3G-H6554823"
+ },
+ "CORE_HOMUN_ALIAS_37": {
+  "en": "Light Covert Combat Unit",
+  "ar": "وحدة قتال\nسرية خفيفة"
+ },
+ "CORE_HOMUN_NAME_01": {
+  "en": "Stratus",
+  "ar": "ستراتوس"
+ },
+ "CORE_HOMUN_NAME_02": {
+  "en": "Nebulosus",
+  "ar": "نيبيولوسوس"
+ },
+ "CORE_HOMUN_NAME_03": {
+  "en": "Cavum",
+  "ar": "كافوم"
+ },
+ "CORE_HOMUN_NAME_04": {
+  "en": "Radiatus",
+  "ar": "رادياتوس"
+ },
+ "CORE_HOMUN_NAME_05": {
+  "en": "Lacunosus",
+  "ar": "لاكونوسوس"
+ },
+ "CORE_HOMUN_NAME_06": {
+  "en": "Perlucidus",
+  "ar": "بيرلوسيدوس"
+ },
+ "CORE_HOMUN_NAME_07": {
+  "en": "Mediocris",
+  "ar": "ميديوكريس"
+ },
+ "CORE_HOMUN_NAME_08": {
+  "en": "Floccus",
+  "ar": "فلوكوس"
+ },
+ "CORE_HOMUN_NAME_09": {
+  "en": "Fractus",
+  "ar": "فراكتوس"
+ },
+ "CORE_HOMUN_NAME_10": {
+  "en": "Pannus",
+  "ar": "بانوس"
+ },
+ "CORE_HOMUN_NAME_11": {
+  "en": "Duplicatus",
+  "ar": "دوبليكاتوس"
+ },
+ "CORE_HOMUN_NAME_12": {
+  "en": "Murus",
+  "ar": "موروس"
+ },
+ "CORE_HOMUN_NAME_13": {
+  "en": "Cumulonimbus",
+  "ar": "كومولونيمبوس"
+ },
+ "CORE_HOMUN_NAME_14": {
+  "en": "Asperatus",
+  "ar": "أسبيراتوس"
+ },
+ "CORE_HOMUN_NAME_15": {
+  "en": "Volutus",
+  "ar": "فولوتوس"
+ },
+ "CORE_HOMUN_NAME_16": {
+  "en": "Castellanus",
+  "ar": "كاستيلانوس"
+ },
+ "CORE_HOMUN_NAME_17": {
+  "en": "Nimbostratus",
+  "ar": "نيمبوستراتوس"
+ },
+ "CORE_HOMUN_NAME_18": {
+  "en": "Tuba",
+  "ar": "توبا"
+ },
+ "CORE_HOMUN_NAME_19": {
+  "en": "Opacus",
+  "ar": "أوباكوس"
+ },
+ "CORE_HOMUN_NAME_20": {
+  "en": "Virga",
+  "ar": "فيرغا"
+ },
+ "CORE_HOMUN_NAME_21": {
+  "en": "Aureole",
+  "ar": "أوريول"
+ },
+ "CORE_HOMUN_NAME_22": {
+  "en": "Congestus",
+  "ar": "كونجستوس"
+ },
+ "CORE_HOMUN_NAME_23": {
+  "en": "Genitus",
+  "ar": "جينيتوس"
+ },
+ "CORE_HOMUN_NAME_24": {
+  "en": "Spissatus",
+  "ar": "سبيساتوس"
+ },
+ "CORE_HOMUN_NAME_25": {
+  "en": "Humilis",
+  "ar": "هوميليس"
+ },
+ "CORE_HOMUN_NAME_26": {
+  "en": "Iridescent",
+  "ar": "إيريدسنت"
+ },
+ "CORE_HOMUN_NAME_27": {
+  "en": "Iridescent Core",
+  "ar": "نواة إيريدسنت"
+ },
+ "CORE_HOMUN_NAME_28": {
+  "en": "Arch-Iridescent",
+  "ar": "آرك إيريدسنت"
+ },
+ "CORE_HOMUN_NAME_29": {
+  "en": "Pyrocumulus",
+  "ar": "بيروكومولوس"
+ },
+ "CORE_HOMUN_NAME_30": {
+  "en": "Arch-Pyrocumulus",
+  "ar": "آرك بيروكومولوس"
+ },
+ "CORE_HOMUN_NAME_31": {
+  "en": "Cirrostratus",
+  "ar": "سيروستراتوس"
+ },
+ "CORE_HOMUN_NAME_32": {
+  "en": "Cirrocumulus",
+  "ar": "سيروكومولوس"
+ },
+ "CORE_HOMUN_NAME_33": {
+  "en": "Stratocumulus",
+  "ar": "ستراتوكومولوس"
+ },
+ "CORE_HOMUN_NAME_34": {
+  "en": "Singularity Chaos",
+  "ar": "سينغيولاريتي الفوضى"
+ },
+ "CORE_HOMUN_NAME_35": {
+  "en": "Singularity Balance",
+  "ar": "سينغيولاريتي التوازن"
+ },
+ "CORE_HOMUN_NAME_36": {
+  "en": "Singularity Definition",
+  "ar": "سينغيولاريتي التعريف"
+ },
+ "CORE_HOMUN_NAME_37": {
+  "en": "Uncinus",
+  "ar": "أنسينوس"
+ },
+ "CORE_HOMUN_NAME_51": {
+  "en": "CIRROSTRATUS CIRROCUMULUS",
+  "ar": "سيروستراتوس\nسيروكومولوس"
+ }
+}

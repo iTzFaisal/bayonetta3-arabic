@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ftb_build  # noqa: E402
 import mcd_build  # noqa: E402
+import misc_build  # noqa: E402
 import pkz  # noqa: E402
 import ptd  # noqa: E402
 from arabic_visual import convert  # noqa: E402
@@ -176,6 +177,8 @@ def main():
     build_mcd(en, ar, files, report)
     chars = build_ptd(en, ar, files, report)
     build_fonts(files, chars)
+    if os.path.exists('text/ui/misc.json'):
+        misc_build.build(files, report)
     out = Path(a.out)
     shutil.rmtree(out, ignore_errors=True)
     pkz.write_new(files, out / 'romfs' / f'{PKZ_NAME}.pkz')
